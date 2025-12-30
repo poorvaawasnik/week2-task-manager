@@ -1,0 +1,8 @@
+.light {
+  background: #f3f4f6;
+  color: #111;
+}
+
+.light .container {
+  background: #ffffff;
+}

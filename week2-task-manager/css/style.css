@@ -1,0 +1,60 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  width: 420px;
+  background: #111827;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+h1 { text-align: center; }
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 90px;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+input, button {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.filters button {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.filters button.active {
+  background: #4b9cff;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: #1f2937;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.task-item.completed {
+  opacity: .6;
+  text-decoration: line-through;
+}
+
+.stats {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
